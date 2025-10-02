@@ -1,0 +1,15 @@
+/home/melih/dev_ws/install/my_package/share/ament_index/resource_index/package_run_dependencies/my_package
+/home/melih/dev_ws/install/my_package/share/ament_index/resource_index/parent_prefix_path/my_package
+/home/melih/dev_ws/install/my_package/share/my_package/environment/ament_prefix_path.sh
+/home/melih/dev_ws/install/my_package/share/my_package/environment/ament_prefix_path.dsv
+/home/melih/dev_ws/install/my_package/share/my_package/environment/path.sh
+/home/melih/dev_ws/install/my_package/share/my_package/environment/path.dsv
+/home/melih/dev_ws/install/my_package/share/my_package/local_setup.bash
+/home/melih/dev_ws/install/my_package/share/my_package/local_setup.sh
+/home/melih/dev_ws/install/my_package/share/my_package/local_setup.zsh
+/home/melih/dev_ws/install/my_package/share/my_package/local_setup.dsv
+/home/melih/dev_ws/install/my_package/share/my_package/package.dsv
+/home/melih/dev_ws/install/my_package/share/ament_index/resource_index/packages/my_package
+/home/melih/dev_ws/install/my_package/share/my_package/cmake/my_packageConfig.cmake
+/home/melih/dev_ws/install/my_package/share/my_package/cmake/my_packageConfig-version.cmake
+/home/melih/dev_ws/install/my_package/share/my_package/package.xml
